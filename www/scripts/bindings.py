@@ -202,7 +202,7 @@ def transKey(key):
 # Output section
 
 def writeUrlToDrawing(config, drawing, public):
-    url = config.refcardURL() if public else Config.webRoot()
+    url = config.refcardURL() if public else Config.webRoot() # disabled for now as it overwrites the virpil left image
     drawing.push()
     drawing.font = getFontPath('SemiBold', 'Normal')
     drawing.font_size = 72
